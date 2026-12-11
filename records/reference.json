@@ -1,0 +1,21 @@
+{
+  "tables": {
+    "test_summary.csv": "c1613a71c5c7044f66e47f79def4ea6f6d2af416e605fbeb568cd1d29326a785",
+    "paired_comparisons.csv": "5053250fc1f535b752d0bc26062ebf177d4d9b4de76eb05c716fcf19862db144",
+    "budget_changes.csv": "90270f5a6f8c2be288a166b966f928d3c70e4c7f49ede13b9d870e10b135b6b7",
+    "rankings.csv": "4c3d692c75d9ff5f367b86c36692a2118f975674acbcb12e6e3c3367c1436355"
+  },
+  "source_locks": {
+    "protocol": "ef2abce61762cf5052b64bfb34f64fb42b4358bff6c953cb5a56664cacf773a1",
+    "repeats": "0ad807615d914ee7517a046883e282d8594356ffd3643e24fe3cab8708d92458"
+  },
+  "raw_inputs": {
+    "error_predictions.csv": "19d76394826b468522baa8b10fd2bea92930b4cecd9e0134a4959c4e5ed86367",
+    "image_indices.json": "7927909ab06995e4f8a08c2c867759c643e0a17cbc51cdc14454e9e002b47af9",
+    "image_tiles.png": "0e2b315a808cb32bc0bc69d33307ab263503d7ac63b1dc6fb08b671d97c7135c",
+    "protocol.json": "bd3a124a312908a21efd71a7b1942f467c389eba8f808624f5b9354532227e26",
+    "repeats.jsonl": "6815e98e089c980e33c28fcf90be15a21ecd4f08dcab317b3fa323882c020afb",
+    "validation.jsonl": "d87fbdfdec64cc0e746f7505a049934aa3ec1e3dea32fe5ff78c1dcf21c87008"
+  },
+  "error_csv_sha256": "625fe7b0149f514c2665415f62ad5d051db079b062cd0909a62fbebf29f38144"
+}

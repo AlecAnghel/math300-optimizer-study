@@ -1,0 +1,99 @@
+{
+  "models": [
+    "softmax",
+    "mlp_small",
+    "mlp_large",
+    "cnn_small",
+    "cnn_large"
+  ],
+  "optimizers": [
+    "sgd",
+    "momentum",
+    "adam",
+    "adamw"
+  ],
+  "grids": {
+    "sgd": [
+      0.03,
+      0.01,
+      0.09,
+      0.003,
+      0.3
+    ],
+    "momentum": [
+      0.03,
+      0.01,
+      0.09,
+      0.003,
+      0.3
+    ],
+    "adam": [
+      0.001,
+      0.0003333333333333333,
+      0.003,
+      0.0001,
+      0.01
+    ],
+    "adamw": [
+      0.001,
+      0.0003333333333333333,
+      0.003,
+      0.0001,
+      0.01
+    ]
+  },
+  "epochs": 15,
+  "batch_size": 128,
+  "train_count": 50000,
+  "validation_count": 10000,
+  "test_count": 10000,
+  "updates_per_epoch": 391,
+  "target": 0.85,
+  "split_seed": 300,
+  "validation_init_seed": 521,
+  "validation_order_seed": 742,
+  "repeat_seed_pairs": [
+    [
+      1171,
+      2171
+    ],
+    [
+      1172,
+      2172
+    ],
+    [
+      1173,
+      2173
+    ]
+  ],
+  "split_sha256": {
+    "training": "80367a185fa169f702e4a9b018693a656f63782c10a441450b141106eb3587a1",
+    "validation": "4c2c2056fb77582c72ce7e7ed3ca5de416bbbd0341e12015ab3a1009c420e4d4"
+  },
+  "parameter_counts": {
+    "softmax": 7850,
+    "mlp_small": 118282,
+    "mlp_large": 1863690,
+    "cnn_small": 20490,
+    "cnn_large": 421898
+  },
+  "adamw": {
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false,
+    "maximize": false
+  },
+  "momentum": 0.9,
+  "official_gzip_sha256": {
+    "t10k-images-idx3-ubyte.gz": "346e55b948d973a97e58d2351dde16a484bd415d4595297633bb08f03db6a073",
+    "t10k-labels-idx1-ubyte.gz": "67da17c76eaffca5446c3361aaab5c3cd6d1c2608764d35dfb1850b086bf8dd5",
+    "train-images-idx3-ubyte.gz": "3aede38d61863908ad78613f6a32ed271626dd12800ba2636569512369268a84",
+    "train-labels-idx1-ubyte.gz": "a04f17134ac03560a47e3764e11b92fc97de4d1bfaf8ba1a3aa29af54cc90845"
+  },
+  "selection": "Highest epoch-15 validation correct count at each prefix budget. On equal counts choose the earlier rate.",
+  "benchmark": "Previously viewed official Fashion-MNIST benchmark. Equal-weight mean and sample SD across three training seeds."
+}
